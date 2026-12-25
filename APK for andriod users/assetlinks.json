@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.paarthag2008.lively_unit_f523.twa",
+        "sha256_cert_fingerprints": ["73:B4:00:CA:B9:AB:D5:AB:7D:BC:14:49:5C:A1:22:B0:EB:58:60:73:C8:92:8E:D0:6E:97:17:DB:25:7C:DB:2D"]
+      }
+    }]
